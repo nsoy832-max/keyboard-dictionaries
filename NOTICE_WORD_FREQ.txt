@@ -1,0 +1,12 @@
+﻿Word lists attribution (wordfreq)
+
+This app includes word lists generated from the wordfreq project:
+https://github.com/rspeer/wordfreq
+
+Licensing (per wordfreq README):
+- Code: Apache License 2.0
+- Data files: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+
+Wordfreq data sources include multiple corpora such as Wikipedia, OpenSubtitles/SUBTLEX,
+NewsCrawl/GlobalVoices, Google Books Ngrams, OSCAR web text, Twitter, Reddit, and others.
+Please keep this notice when redistributing the dictionaries.
